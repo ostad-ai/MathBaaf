@@ -11,7 +11,7 @@ No LaTeX installation required – just download and start weaving equations.
 <tr>
 
 <td><img src="Media/ver-0-0.jpg" alt="A snapshot of the app: MathBaaf, version 0.0" width="500"/>
-Figure 1: A snapshot of the app: MathBaaf, version 0.0, while working.</td>
+<br>Figure 1: A snapshot of the app: MathBaaf, version 0.0, while working.</td>
 
 </tr>
 
