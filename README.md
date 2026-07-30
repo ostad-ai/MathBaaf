@@ -39,8 +39,8 @@ No LaTeX installation required – just download and start weaving equations.
 
 ## 🚀 Installation
 
-1. Download the latest `MathBaaf.zip` from the [Releases](https://github.com/ostad-ai/MathBaaf/releases) page.
-2. Extract the zip – you’ll find:
+1. Download the latest `MathBaaf.rar` from the [Releases](https://drive.google.com/file/d/1VKQ1fYzDDJ5jLrrEIG4PJgG-tn5AIb_6/view?usp=sharing) page.
+2. Extract the compressed one – you’ll find:
    - `MathBaaf.exe` – the main application.
    - `MathJaxLocal\` – the MathJax rendering engine.
    - `resvg_wrapper.dll` – required for PNG/SVG export.
