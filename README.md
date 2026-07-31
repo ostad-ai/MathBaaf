@@ -39,12 +39,11 @@ No LaTeX installation required – just download and start weaving equations.
 
 ## 🚀 Installation
 
-1. Download the latest `MathBaaf.rar` from the [Releases](https://drive.google.com/file/d/1VKQ1fYzDDJ5jLrrEIG4PJgG-tn5AIb_6/view?usp=sharing) page.
+1. Download the latest `MathBaaf.rar` from the [Releases](https://drive.google.com/file/d/13t5WtS0oSnX9h_XVaSzteK7R6wYiJUal/view?usp=sharing) page.
 2. Extract the compressed one – you’ll find:
    - `MathBaaf.exe` – the main application.
-   - `MathJaxLocal\` – the MathJax rendering engine.
-   - `resvg_wrapper.dll` – required for PNG/SVG export.
-3. Keep all three items together in the same folder.
+   - along some other files and folders.
+3. Keep all the items together in the same folder.
 4. Double‑click `MathBaaf.exe` to run.
 
 > **Note:** No additional software is required. The app runs on Windows 10 or later.
@@ -83,5 +82,5 @@ You can also use the **Command Palette** (`Ctrl+Shift+P`) to search and insert a
 
 ---
 ## This archive includes the executable program: **MathBaaf.exe**, which is suitable for **Windows 10** and over. You should click on the executable to run.
-[Download the archive for win64](https://drive.google.com/file/d/1VKQ1fYzDDJ5jLrrEIG4PJgG-tn5AIb_6/view?usp=sharing)
+[Download the archive for win64](https://drive.google.com/file/d/13t5WtS0oSnX9h_XVaSzteK7R6wYiJUal/view?usp=sharing)
 ---
