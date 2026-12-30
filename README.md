@@ -1,86 +1,101 @@
-# 🔢 MathBaaf – The Mathematical Weaver
+# 🔢 MathBaaf v0.1 – The Mathematical Weaver
 
-**MathBaaf** is a free, offline, desktop equation editor and LaTeX renderer for Windows.  
-Write beautiful mathematical formulas with an intuitive symbol palette, real‑time preview, and export to SVG/PNG.  
-No LaTeX installation required – just download and start weaving equations.
- 
-**Hint**: This is the first version, version 0.0 of the app.
+**MathBaaf** is a free, offline desktop equation editor and LaTeX renderer for Windows. It helps you write, edit, preview, and export mathematical formulas through an intuitive editing interface and a rich mathematical symbol palette.
+
+Write beautiful mathematical expressions with a live MathJax-powered preview, then export your work as SVG or high-resolution PNG. No separate LaTeX installation is required.
+
+> **Version 0.1** is the next release following the initial **v0.0** release. This README describes the v0.1 Windows package.
+
 ---
+
+## 🖼️ Application Preview
 
 <table>
 <tr>
-
-<td><img src="Media/ver-0-0.jpg" alt="A snapshot of the app: MathBaaf, version 0.0" width="500"/>
-<br>Figure 1: A snapshot of the app: MathBaaf, version 0.0, while working.</td>
-
+<td>
+<img src="Media/ver-0-0.jpg" alt="MathBaaf application window from version 0.0" width="500"/>
+<br/>
+Figure 1: Screenshot from the earlier v0.0 release. A v0.1 screenshot can replace this image when available.
+</td>
 </tr>
-
 </table>
 
+---
 
 ## ✨ Features
 
-- **🖋️ Live Preview** – see your formula rendered as you type, powered by MathJax 3.
-- **🧰 Rich Symbol Palette** – fractions, roots, Greek letters, calculus, operators, arrows, matrices, environments, colors, decorations, and more – all at your fingertips.
-- **🔍 Magnifier Tool** – a circular, draggable lens that magnifies any part of the canvas for fine‑tuned inspection.
-- **🎨 Dark Mode** – easy on the eyes during late‑night sessions.
-- **📤 Export & Copy** – save as SVG or high‑resolution PNG (with transparent or white background). Copy equations directly to the clipboard for pasting into Word, Paint, or other apps.
-- **⌨️ Keyboard Shortcuts** – fast insertion of common structures (`Ctrl+Shift+F` for fraction, `Ctrl+Shift+S` for square root, etc.) and a command palette (`Ctrl+Shift+P`) to search and insert any symbol.
-- **💾 Undo/Redo, Favorites, Recents** – keep your workflow smooth and uninterrupted.
-- **📂 Portable** – a single `.exe` (with a local folder) that runs anywhere. No installer needed.
+- **🖋️ Live Formula Preview** – See your mathematical expression rendered as you type, powered by MathJax 3.
+- **🧰 Rich Mathematical Symbol Palette** – Quickly insert fractions, roots, Greek letters, calculus symbols, operators, relations, arrows, matrices, environments, colors, decorations, and many other mathematical constructs.
+- **🔍 Magnifier Tool** – Use a circular, draggable magnifying lens to inspect details on the formula canvas.
+- **🎨 Dark Mode** – Switch to a darker interface for comfortable viewing.
+- **📤 Export and Copy** – Export formulas as SVG or high-resolution PNG, with transparent or white backgrounds. Copy a formula as an image for use in Word, Paint, and other applications.
+- **⌨️ Keyboard Shortcuts** – Insert common mathematical structures quickly, or open the Command Palette (`Ctrl+Shift+P`) to search for commands and symbols.
+- **💾 Undo/Redo, Favorites, and Recents** – Revisit recent commands, save frequently used snippets, and undo or redo edits.
+- **📂 Portable Windows Package** – Distributed as a ZIP archive. No installer or separate LaTeX installation is required. Keep the executable together with its supporting files and folders.
 
 ---
 
-## 📸 Screenshots
+## 🚀 Download and Installation
 
-*TODO: Add a screenshot of the main window with a formula and the magnifier in action.*
+1. Open the **Releases** section of this GitHub repository.
+2. Under the **MathBaaf v0.1** release, download **`MathBaafv01.zip`** from the Assets section.
+3. Extract the entire ZIP archive into a folder of your choice.
+4. Keep all extracted files and folders together; do not move `MathBaaf.exe` away from its supporting files.
+5. Double-click **`MathBaaf.exe`** to launch the application.
 
----
+**Package details**
 
-## 🚀 Installation
+- Release: `v0.1`
+- Archive: `MathBaafv01.zip`
+- Main executable: `MathBaaf.exe`
+- Platform: Windows 10 or later
+- Distribution: Portable ZIP package (approximately 95 MB)
 
-1. Download the latest `MathBaaf.rar` from the [Releases](https://drive.google.com/file/d/13t5WtS0oSnX9h_XVaSzteK7R6wYiJUal/view?usp=sharing) page.
-2. Extract the compressed one – you’ll find:
-   - `MathBaaf.exe` – the main application.
-   - along some other files and folders.
-3. Keep all the items together in the same folder.
-4. Double‑click `MathBaaf.exe` to run.
-
-> **Note:** No additional software is required. The app runs on Windows 10 or later.
+> **Important:** Extract the complete archive before running the application. Do not try to run `MathBaaf.exe` from inside the ZIP preview.
 
 ---
 
 ## 🧪 Usage
 
-1. Launch MathBaaf.
-2. Type LaTeX code directly into the top input box, or use the toolbar buttons to insert symbols and structures.
-3. The rendered formula appears instantly in the bottom pane.
-4. **Export** via *File → Export as PNG…* or *File → Export as SVG…*.
-5. **Copy** the formula as an image with *File → Copy as Image…* (or press `Ctrl+Shift+C`).
-6. Use the **Magnifier** tool (toolbar button) to zoom into any part of the canvas by holding the left mouse button.
+1. Launch `MathBaaf.exe`.
+2. Type LaTeX code into the input area, or use the toolbar menus to insert symbols and mathematical structures.
+3. View the rendered formula in the preview pane as you edit.
+4. Export your formula using **File → Export as PNG…** or **File → Export as SVG…**.
+5. Copy the formula as an image using **File → Copy as Image…**, or press `Ctrl+Shift+C`.
+6. To inspect a detail of the formula, activate the **Magnifier** tool and hold the left mouse button while moving over the canvas.
 
 ---
 
 ## ⌨️ Keyboard Shortcuts
 
 | Shortcut | Action |
-|----------|--------|
-| `Ctrl+Shift+F` | Insert fraction (`\frac{}{}`) |
-| `Ctrl+Shift+S` | Insert square root (`\sqrt{}`) |
-| `Ctrl+Shift+I` | Insert integral (`\int_{}^{}`) |
-| `Ctrl+Shift+L` | Insert limit (`\lim_{x \to \infty}`) |
-| `Ctrl+Shift+M` | Insert matrix (`\begin{pmatrix}...\end{pmatrix}`) |
-| `Ctrl+Shift+B` | Insert binomial (`\binom{n}{k}`) |
-| `Ctrl+Shift+G` | Insert Greek letter (`\alpha`) |
-| `Ctrl+Shift+T` | Insert text (`\text{}`) |
-| `Ctrl+Shift+C` | Copy as image |
-| `Ctrl+Shift+P` | Open Command Palette |
-| `Ctrl+K` | Show this help |
-| `Tab` | Jump to next placeholder inside a snippet |
+|---|---|
+| `Ctrl+Shift+F` | Insert a fraction (`\frac{}{}`) |
+| `Ctrl+Shift+S` | Insert a square root (`\sqrt{}`) |
+| `Ctrl+Shift+I` | Insert an integral (`\int_{}^{}`) |
+| `Ctrl+Shift+L` | Insert a limit (`\lim_{x \to \infty}`) |
+| `Ctrl+Shift+M` | Insert a matrix (`\begin{pmatrix}...\end{pmatrix}`) |
+| `Ctrl+Shift+B` | Insert a binomial coefficient (`\binom{n}{k}`) |
+| `Ctrl+Shift+G` | Insert a Greek letter (for example, `\alpha`) |
+| `Ctrl+Shift+T` | Insert a text command (`\text{}`) |
+| `Ctrl+Shift+C` | Copy the formula as an image |
+| `Ctrl+Shift+P` | Open the Command Palette |
+| `Ctrl+K` | Show keyboard shortcuts/help |
+| `Tab` | Jump to the next placeholder in an inserted snippet |
 
-You can also use the **Command Palette** (`Ctrl+Shift+P`) to search and insert any symbol by name.
+You can also use the **Command Palette** (`Ctrl+Shift+P`) to search for and insert commands and symbols by name.
 
 ---
-## This archive includes the executable program: **MathBaaf.exe**, which is suitable for **Windows 10** and over. You should click on the executable to run.
-[Download the archive for win64](https://drive.google.com/file/d/13t5WtS0oSnX9h_XVaSzteK7R6wYiJUal/view?usp=sharing)
+
+## 📦 Release History
+
+- **v0.1** – Current Windows release. Download `MathBaafv01.zip` from the GitHub Releases page.
+- **v0.0** – Initial release of MathBaaf.
+
+See the individual GitHub Release entries for the release-specific information and downloadable packages.
+
 ---
+
+## 💬 Feedback
+
+Questions, bug reports, and suggestions are welcome. Please use the repository's **Issues** section to report a problem or suggest an improvement.
