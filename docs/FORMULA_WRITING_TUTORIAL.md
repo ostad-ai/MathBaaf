@@ -260,7 +260,7 @@ $$
 \zeta(s)
 &= \underbrace{\sum_{n=1}^{\infty}\frac{1}{n^s}}_{\text{Dirichlet series}} \\
 &= \underbrace{\prod_{p\,\mathrm{prime}}\frac{1}{1-p^{-s}}}_{\text{Euler product}},
-\qquad \operatorname{Re}(s)>1
+\qquad \mathrm{Re}(s)>1
 \end{aligned}
 $$
 
