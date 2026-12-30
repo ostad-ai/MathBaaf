@@ -46,7 +46,9 @@ Use `\frac` for a fraction and `\sqrt` for a square root.
 ```
 
 $$
+
 \frac{a+b}{c+d}
+
 $$
 
 ```latex
@@ -54,7 +56,9 @@ $$
 ```
 
 $$
+
 \sqrt{x^2+y^2}
+
 $$
 
 For a root of another degree, put the index in square brackets:
@@ -64,7 +68,9 @@ For a root of another degree, put the index in square brackets:
 ```
 
 $$
+
 \sqrt[3]{x+1}
+
 $$
 
 **Visual alternative:** choose **Insert → Visual Equation Editor** to build fractions, radicals, superscripts, subscripts, groups, and supported calculus structures through the visual interface.
@@ -87,7 +93,9 @@ Common operators include:
 ```
 
 $$
+
 \sin(x)+\cos(x),\qquad \log(x),\qquad \lim_{x\to\infty}f(x)
+
 $$
 
 You can also type `\infty`, `\partial`, `\nabla`, `\forall`, `\exists`, `\leq`, `\geq`, `\neq`, `\approx`, and many other commands. Search for commands and symbols in the **Command Center** (`Ctrl+Shift+P`).
@@ -101,7 +109,9 @@ Large operators commonly use `_` for a lower limit and `^` for an upper limit.
 ```
 
 $$
+
 \sum_{k=1}^{n} k = \frac{n(n+1)}{2}
+
 $$
 
 ```latex
@@ -109,7 +119,9 @@ $$
 ```
 
 $$
+
 \int_0^1 x^2 \, dx = \frac{1}{3}
+
 $$
 
 ```latex
@@ -117,7 +129,9 @@ $$
 ```
 
 $$
+
 \lim_{x\to 0}\frac{\sin x}{x}=1
+
 $$
 
 The toolbar and **Visual Equation Editor** can help insert common calculus structures without memorizing every command.
@@ -131,7 +145,9 @@ f(x)=x^2 \qquad \text{where } x>0
 ```
 
 $$
+
 f(x)=x^2\qquad \text{where }x>0
+
 $$
 
 Use `\operatorname{...}` for a named mathematical operator, and `\textcolor{blue}{...}` when you want colored text and the selected color is supported by the renderer.
@@ -145,7 +161,9 @@ Braces can label meaningful parts of a formula without adding a separate paragra
 ```
 
 $$
+
 \underbrace{a+b+c}_{\text{three terms}}
+
 $$
 
 ```latex
@@ -153,7 +171,9 @@ $$
 ```
 
 $$
+
 \overbrace{x_1+x_2+\cdots+x_n}^{\text{sum of }n\text{ terms}}
+
 $$
 
 ## 7. Parentheses, brackets, and absolute values
@@ -165,7 +185,9 @@ For delimiters that should grow with the expression, use matching `\left` and `\
 ```
 
 $$
+
 \left(\frac{a+b}{c+d}\right)
+
 $$
 
 For absolute values:
@@ -175,7 +197,9 @@ For absolute values:
 ```
 
 $$
+
 \left|x-3\right|
+
 $$
 
 Always pair `\left` with `\right`. For a delimiter that should be invisible on one side, use a dot, such as `\left.` or `\right.`.
@@ -192,10 +216,12 @@ f(x) &= x^2+2x+1 \\
 ```
 
 $$
+
 \begin{aligned}
 f(x) &= x^2+2x+1 \\
      &= (x+1)^2
 \end{aligned}
+
 $$
 
 **Do not add `\\` after the final row.** A row break is needed between rows, not after the last row.
@@ -216,10 +242,12 @@ c & d
 ```
 
 $$
+
 \begin{pmatrix}
 a & b \\
 c & d
 \end{pmatrix}
+
 $$
 
 A piecewise function uses `cases`:
@@ -232,10 +260,12 @@ x^2, & x\geq 0 \\
 ```
 
 $$
+
 f(x)=\begin{cases}
 x^2, & x\geq 0 \\
 -x, & x<0
 \end{cases}
+
 $$
 
 For a visual workflow, choose **Insert → Matrix & Cases Builder** to create matrices, determinants, and piecewise/cases expressions with rows and columns.
@@ -264,11 +294,13 @@ This compact example combines a sum, a product, text labels, and underbraces:
 ```
 
 $$
+
 \zeta(s)=
 \underbrace{\sum_{n=1}^{\infty}\frac{1}{n^s}}_{\text{Dirichlet series}}
 =
 \underbrace{\prod_{p\,\mathrm{prime}}\frac{1}{1-p^{-s}}}_{\text{Euler product}},
 \qquad \operatorname{Re}(s)>1
+
 $$
 
 This is a good example for the live preview and for an SVG/PNG export.
