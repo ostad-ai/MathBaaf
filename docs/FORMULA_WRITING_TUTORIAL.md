@@ -256,15 +256,15 @@ The preview resolves equation numbers in document order and updates references w
 This example combines the Dirichlet series and the Euler product representation of the Riemann zeta function:
 
 $$
-\zeta(s)=
-\underbrace{\sum_{n=1}^{\infty}\frac{1}{n^s}}_{\text{Dirichlet series}}
-=
-\underbrace{\prod_{p\,\mathrm{prime}}\frac{1}{1-p^{-s}}}_{\text{Euler product}},
+\begin{aligned}
+\zeta(s)
+&= \underbrace{\sum_{n=1}^{\infty}\frac{1}{n^s}}_{\text{Dirichlet series}} \\
+&= \underbrace{\prod_{p\,\mathrm{prime}}\frac{1}{1-p^{-s}}}_{\text{Euler product}},
 \qquad \operatorname{Re}(s)>1
+\end{aligned}
 $$
 
 This is a good example for the live preview and for an SVG/PNG export.
-
 ## 12. Save, preview, and export
 
 - **Save** your source as a `.tex` file with `Ctrl+S`. Use **Save As** (`Ctrl+Shift+S`) to choose another filename or location.
