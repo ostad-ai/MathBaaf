@@ -253,15 +253,7 @@ The preview resolves equation numbers in document order and updates references w
 
 ## 11. A complete example: the Riemann zeta function
 
-This compact example combines a sum, a product, text labels, and underbraces:
-
-```latex
-\zeta(s)=
-\underbrace{\sum_{n=1}^{\infty}\frac{1}{n^s}}_{\text{Dirichlet series}}
-=
-\underbrace{\prod_{p\,\mathrm{prime}}\frac{1}{1-p^{-s}}}_{\text{Euler product}},
-\qquad \operatorname{Re}(s)>1
-```
+This example combines the Dirichlet series and the Euler product representation of the Riemann zeta function:
 
 $$
 \zeta(s)=
