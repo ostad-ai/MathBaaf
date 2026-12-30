@@ -15,7 +15,12 @@ Write beautiful mathematical expressions with a live MathJax-powered preview, th
 <td>
 <img src="Media/ver-0-0.jpg" alt="MathBaaf application window from version 0.0" width="500"/>
 <br/>
-Figure 1: Screenshot from the earlier v0.0 release. A v0.1 screenshot can replace this image when available.
+Figure 1: Screenshot from the earlier Mathbaaf, version 0.0.
+</td>
+<td>
+<img src="Media/ver-0-1.jpg" alt="MathBaaf application window from version 0.1" width="500"/>
+<br/>
+Figure 2: Screenshot from the MathBaaf, version 0.1 .
 </td>
 </tr>
 </table>
