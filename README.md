@@ -45,6 +45,12 @@ Figure 2: MathBaaf, version 0.1. The screenshots show the earlier application re
 
 ---
 
+## 📘 Formula-Writing Tutorial
+
+New to LaTeX or want practical examples? Follow the **[MathBaaf Formula-Writing Tutorial](docs/FORMULA_WRITING_TUTORIAL.md)**. It covers the basics, fractions, roots, Greek letters, sums and integrals, text and braces, multi-line alignment, matrices, cases, equation numbering, references, and exporting your work.
+
+---
+
 ## 🆕 What's New in v0.1.1
 
 - **Fixed excessive preview scrolling** – Removed the unnecessary blank area below long, multi-line display formulas. The MathJax accessibility MathML element is kept available but constrained so it does not extend the preview's scrollable area.
